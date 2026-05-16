@@ -1,0 +1,17 @@
+# OS
+Thumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+
+# Logs
+runner/logs/*.log
+
+# Sensitive private notes
+*.secret.md
+*.private.md
+
+# Optional local-only documents
+docs/layers/finance/accounts.md
+docs/layers/health/medical-records.md
