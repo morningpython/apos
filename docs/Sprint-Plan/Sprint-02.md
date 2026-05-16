@@ -27,8 +27,11 @@ Sprint-02의 목적은 템플릿만 존재하는 핵심 문서를 실제 내용�
 | S02-003 | As a system owner, I want to operationalize Life-OS routines so that weekly execution becomes repeatable. | 3 | ✅ Done | ALAN |
 | S02-004 | As a system owner, I want to complete Career Roadmap As-Is and short-term goals so that career planning drives backlog choices. | 3 | ✅ Done | ALAN |
 | S02-005 | As a DevOps owner, I want Git/README/Runner Logs conventions so that progress becomes auditable. | 5 | ✅ Done | ALAN |
+| S02-006 | As a system owner, I want a Health layer draft so that physical sustainability becomes part of APOS operations. | 3 | ✅ Done | ALAN |
+| S02-007 | As a system owner, I want a Finance layer draft so that monthly money review can be operationalized. | 3 | ✅ Done | ALAN |
+| S02-008 | As a system owner, I want a Learning layer draft so that learning can be tracked as an execution loop. | 3 | ✅ Done | ALAN |
 
-총 Story Points: 16
+총 Story Points: 25
 
 ---
 
@@ -155,8 +158,18 @@ Git이 준비되면 다음 전략을 적용한다.
 - 루트 `README.md`, `.gitignore`, `runner/logs/README.md` 추가 완료
 - Git 저장소 `main` 브랜치로 초기화 완료
 - Runner 로그 기록 기능 검증 완료
+- Health, Finance, Learning 레이어 초안 작성 완료
+- Sprint-02 다음 Story 기준 브랜치 생성 완료
+
+### 생성된 Story 브랜치
+
+| Story | Branch |
+|------|--------|
+| S02-006 | `feature/sprint-02/s02-006-health-layer` |
+| S02-007 | `feature/sprint-02/s02-007-finance-layer` |
+| S02-008 | `feature/sprint-02/s02-008-learning-layer` |
 
 ### 남은 확인 항목
 
-- 첫 번째 Git commit 생성
 - Sprint-02 종료 시 Weekly Report와 회고 작성
+- Sprint-03 후보 중 우선 Story 확정
