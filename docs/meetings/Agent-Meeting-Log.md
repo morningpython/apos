@@ -176,3 +176,58 @@
 | Weekly Report 첫 파일 생성 | ALAN | 2026-05-23 | ⬜ |
 | Sprint-02 종료 회고 작성 | ALAN | 2026-05-29 | ⬜ |
 
+---
+
+### Meeting #004 — 2026-05-17 11:30
+
+**목적**: Season 2 Sprint Planning 수립 및 스프린트 문서 체계 확정  
+**참석자**: ALAN, Team Agent, Architect Agent, Agile/Scrum Agent, Backend Agent, Frontend Agent, Mobile Agent, QA/Test Agent, Tech Writer Agent  
+**소요 시간**: 55분
+
+#### 안건
+1. Season 2의 Epic과 Story 체계 정의
+2. Sprint-03 ~ Sprint-06 배치 전략 수립
+3. 브랜치/PR/TDD 규칙을 Sprint 문서에 표준화
+4. Meeting Log 및 Summary 문서 반영
+
+#### 발언 기록
+- Team Agent: Season 2는 `운영 루프 정착 → 설계 고정 → TypeScript 기반 정렬 → MVP 흐름 확정`의 4개 스프린트로 운영한다.
+- Architect Agent: Architecture Index와 Kickoff 문서 체계가 먼저 고정되어야 이후 API, SRS, DB, UI Story가 흔들리지 않는다.
+- Agile/Scrum Agent: 각 스프린트는 2주, Story 4개 내외로 유지하고 리스크가 큰 설계 Story를 앞단에 배치한다.
+- Backend Agent: Sprint-04에서 도메인/API/DB Story를 정의하고 Sprint-05에서 API 셸 설계로 연결하는 흐름이 적절하다.
+- Frontend Agent: Sprint-05부터 Web 정보구조와 첫 3개 화면을 정의해야 Sprint-06의 MVP 사용자 흐름이 선명해진다.
+- Mobile Agent: 모바일은 즉시 구현보다 Sprint-06에서 입력/동기화 전략을 정의하고 후속 시즌으로 넘기는 staged 접근이 안전하다.
+- QA/Test Agent: 문서형 TDD에서 구현형 TDD로 전환되는 시즌이므로 모든 Story에 테스트 레벨(Unit/Integration/E2E)과 실패 기준을 넣어야 한다.
+- Tech Writer Agent: 모든 Sprint 문서는 동일한 구조로 유지하고 Summary 문서에서 Epic, Story, 브랜치, PR, TDD 전략을 한 번에 참조할 수 있어야 한다.
+
+#### ✅ 동의 요소
+- Season 2는 Sprint-03 ~ Sprint-06의 4개 스프린트로 구성한다
+- 기존 `docs/Sprint-Plan/` 폴더를 유지하고 새 Sprint 문서를 추가한다
+- Sprint 문서에는 Story, Acceptance Criteria, TDD, 브랜치, PR, 리스크를 모두 포함한다
+- Summary 문서를 별도로 만들어 Season 2 전체 그림을 고정한다
+
+#### ⚡ 갈등 요소
+- 브랜치 전략은 현재 저장소의 `main` 단일 운영과 긴장 관계가 있다
+- 그러나 이번 문서는 향후 Sprint 운영 규칙 정의 문서로 기록하고, 실제 Git 운영 전환 여부는 별도 의사결정 대상으로 남긴다
+
+#### 🤝 합의 요소
+- Season 2 문서는 사용자 요청 규칙에 맞춰 Sprint 브랜치/Story 커밋/PR 전략을 포함한다
+- 내부 상세 추론 전문 대신 역할별 결정 로그를 공개 기록으로 남긴다
+- Agent Meeting Log는 기존 경로인 `docs/meetings/Agent-Meeting-Log.md` 에 append 한다
+
+#### 🔑 핵심 이슈
+- 현재 저장소는 문서 운영체계 단계이며, 구현 전 설계 품질을 높이는 것이 중요하다
+- Season 2는 문서 작성이 아니라 `실행 가능한 운영 구조` 와 `구현 가능한 설계 구조` 를 동시에 만드는 전환기다
+- 테스트 전략을 늦게 붙이면 이후 TypeScript 구현 품질이 흔들릴 수 있다
+
+#### 📌 Action Items
+| 항목 | 담당 | 기한 | 상태 |
+|------|------|------|------|
+| Sprint-03 실행 기록 템플릿 작성 착수 | ALAN | 2026-05-31 | ⬜ |
+| Architecture Index 초안 생성 | ALAN | 2026-05-31 | ⬜ |
+| KPI 스키마 및 Kickoff 문서 4종 초안 준비 | ALAN | 2026-06-14 | ⬜ |
+| TypeScript workspace 경계 설계 리뷰 | ALAN | 2026-06-28 | ⬜ |
+| Season 2 Summary 기준으로 구현 착수 readiness 점검 | ALAN | 2026-07-12 | ⬜ |
+
+회의록 업데이트 완료
+
